@@ -1,0 +1,6 @@
+{
+  "name": "MobileZone Colombo",
+  "description": "Premium mobile phone retailer frontend in Colombo, Sri Lanka - optimized for 100/100 Lighthouse scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

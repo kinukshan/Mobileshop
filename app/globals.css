@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1A56DB;
+  --color-primary-dark: #1E429F;
+  --color-primary-light: #EEF2FF;
+  --color-accent: #FF6B35;
+  --color-accent-dark: #E55A28;
+  --color-success: #057A55;
+  --color-error: #E02424;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  
+  --animate-fade-in: fadeIn 0.15s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Invisible but keyboard-navigable skip link */
+.skip-nav {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.skip-nav:focus {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  width: auto;
+  height: auto;
+  padding: 1rem 1.5rem;
+  background-color: #1A56DB;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  z-index: 9999;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  outline: 3px solid #FF6B35;
+  outline-offset: 2px;
+}
+
+/* Focus indicator resets and enhancements */
+*:focus-visible {
+  outline: 3px solid #1A56DB;
+  outline-offset: 2px;
+}
+
+/* Base resets & styles for smooth performance */
+html {
+  scroll-behavior: smooth;
+  background-color: #F9FAFB;
+  color: #111827;
+}
+
+body {
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Respect user's motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

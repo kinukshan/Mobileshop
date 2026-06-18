@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /customers/
+Sitemap: https://mobilezone.lk/sitemap.xml
